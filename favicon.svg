@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="3 22 58 62">
+  <!-- Ears -->
+  <ellipse cx="14" cy="38" rx="9" ry="11" fill="#c09050"/>
+  <ellipse cx="48" cy="38" rx="9" ry="11" fill="#c09050"/>
+  <ellipse cx="14" cy="40" rx="5.5" ry="6.5" fill="#c87060"/>
+  <ellipse cx="48" cy="40" rx="5.5" ry="6.5" fill="#c87060"/>
+
+  <!-- Head -->
+  <ellipse cx="31" cy="58" rx="22" ry="24" fill="#c09050"/>
+
+  <!-- Eye patches -->
+  <ellipse cx="20" cy="57" rx="10" ry="9" fill="#2a1408"/>
+  <ellipse cx="42" cy="57" rx="10" ry="9" fill="#2a1408"/>
+
+  <!-- Eyes whites -->
+  <circle cx="20" cy="56" r="6" fill="white"/>
+  <circle cx="42" cy="56" r="6" fill="white"/>
+  <!-- Irises -->
+  <circle cx="20" cy="56" r="4" fill="#5a3010"/>
+  <circle cx="42" cy="56" r="4" fill="#5a3010"/>
+  <!-- Pupils -->
+  <circle cx="21" cy="56" r="2.5" fill="#100800"/>
+  <circle cx="43" cy="56" r="2.5" fill="#100800"/>
+  <!-- Highlights -->
+  <circle cx="22" cy="54" r="1.2" fill="white"/>
+  <circle cx="44" cy="54" r="1.2" fill="white"/>
+
+  <!-- Nose -->
+  <ellipse cx="31" cy="71" rx="5.5" ry="3.5" fill="#6a3010"/>
+  <!-- Mouth -->
+  <path d="M27 75 Q31 79 35 75" stroke="#6a3010" stroke-width="1.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Safari hat brim -->
+  <ellipse cx="31" cy="37" rx="28" ry="6" fill="#c89040"/>
+  <!-- Hat crown -->
+  <ellipse cx="31" cy="34" rx="16" ry="12" fill="#b87c30"/>
+  <!-- Hat band -->
+  <path d="M15 37 Q31 32 47 37" stroke="#9a6020" stroke-width="2" fill="none"/>
+</svg>
